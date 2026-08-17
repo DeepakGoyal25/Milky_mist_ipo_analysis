@@ -235,13 +235,9 @@ A full investment-banking valuation would triangulate:
 
 **DCF**
 
-*
+*  **Trading Comparables**
 
-**Trading Comparables**
-
-*
-
-**Precedent Transactions**
+*  **Precedent Transactions**
 
 ↓
 
